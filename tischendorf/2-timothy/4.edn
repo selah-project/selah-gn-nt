@@ -1,0 +1,387 @@
+{:lang :gn,
+ :book :2-timothy,
+ :chapter 4,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-12T17:53:41.232111117Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "071daeb41365acf5aaf9ecce27003a8bab8d96daf8d5183527ea7ae53db4f9bd"}},
+ :receipts
+ {1 "2026-10-12T17:53:41.232111117Z",
+  2 "2026-10-12T17:53:41.232111117Z",
+  3 "2026-10-12T17:53:41.232111117Z",
+  4 "2026-10-12T17:53:41.232111117Z",
+  5 "2026-10-12T17:53:41.232111117Z",
+  6 "2026-10-12T17:53:41.232111117Z",
+  7 "2026-10-12T17:53:41.232111117Z",
+  8 "2026-10-12T17:53:41.232111117Z",
+  9 "2026-10-12T17:53:41.232111117Z",
+  10 "2026-10-12T17:53:41.232111117Z",
+  11 "2026-10-12T17:53:41.232111117Z",
+  12 "2026-10-12T17:53:41.232111117Z",
+  13 "2026-10-12T17:53:41.232111117Z",
+  14 "2026-10-12T17:53:41.232111117Z",
+  15 "2026-10-12T17:53:41.232111117Z",
+  16 "2026-10-12T17:53:41.232111117Z",
+  17 "2026-10-12T17:53:41.232111117Z",
+  18 "2026-10-12T17:53:41.232111117Z",
+  19 "2026-10-12T17:53:41.232111117Z",
+  20 "2026-10-12T17:53:41.232111117Z",
+  21 "2026-10-12T17:53:41.232111117Z",
+  22 "2026-10-12T17:53:41.232111117Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Διαμαρτύρομαι" "acheʼaite che ñeʼẽme"]
+   ["ἐνώπιον" "tenondepe"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "Tupã"]
+   ["καὶ" "ha"]
+   ["Χριστοῦ" "Kristo"]
+   ["Ἰησοῦ," "Jesus"]
+   ["τοῦ" "[art.]"]
+   ["μέλλοντος" "ovaʼekuépe"]
+   ["κρίνειν" "ohekojojaʼtava"]
+   ["ζῶντας" "ovevakuépe"]
+   ["καὶ" "ha"]
+   ["νεκρούς," "mateÿnguéra"]
+   ["καὶ" "ha"]
+   ["τὴν" "[art.]"]
+   ["ἐπιφάνειαν" "jehechauka ára"]
+   ["αὐτοῦ" "hegua"]
+   ["καὶ" "ha"]
+   ["τὴν" "[art.]"]
+   ["βασιλείαν" "tekokué"]
+   ["αὐτοῦ·" "hegua"]],
+  2
+  [["κήρυξον" "emoñeʼẽ ñemboʼeguara"]
+   ["τὸν" "[art.]"]
+   ["λόγον," "ñeʼẽ"]
+   ["ἐπίστηθι" "eju eñoĩ"]
+   ["εὐκαίρως" "ára oĩhápe"]
+   ["ἀκαίρως," "ára ʼı́rimépe"]
+   ["ἔλεγξον," "emyatyrõ jejava"]
+   ["παρακάλεσον," "emongyhyje"]
+   ["ἐπιτίμησον," "embochatiʼi"]
+   ["ἐν" "-pe"]
+   ["πάσῃ" "opavavéva"]
+   ["μακροθυμίᾳ" "pyʼaguatavyvy"]
+   ["καὶ" "ha"]
+   ["διδαχῇ." "ñemoarandu"]],
+  3
+  [["ἔσται" "otáva"]
+   ["γὰρ" "guaʼupe"]
+   ["καιρὸς" "ára"]
+   ["ὅτε" "upe aravópe"]
+   ["τῆς" "[art.]"]
+   ["ὑγιαινούσης" "ikatuʼỹva ojejava"]
+   ["διδασκαλίας" "ñemoarandu"]
+   ["οὐκ" "nahániri"]
+   ["ἀνέξονται," "omboaretevaʼerã"]
+   ["ἀλλὰ" "hákatu"]
+   ["κατὰ" "rehe"]
+   ["τὰς" "[art.]"]
+   ["ἰδίας" "têra"]
+   ["ἐπιθυμίας" "mbohoryvéva"]
+   ["ἑαυτοῖς" "ichupekuéra"]
+   ["ἐπισωρεύσουσιν" "ombyatyta"]
+   ["διδασκάλους" "mboʼeharakuéra"]
+   ["κνηθόμενοι" "okunythyvéva"]
+   ["τὴν" "[art.]"]
+   ["ἀκοήν," "aighteroviã"]],
+  4
+  [["καὶ" "ha"]
+   ["ἀπὸ" "-gui"]
+   ["μὲν" "katuete"]
+   ["τῆς" "[art.]"]
+   ["ἀληθείας" "tekoetepe"]
+   ["τὴν" "[art.]"]
+   ["ἀκοὴν" "aighteroviã"]
+   ["ἀποστρέψουσιν," "ombojere osẽta"]
+   ["ἐπὶ" "upe"]
+   ["δὲ" "hákatu"]
+   ["τοὺς" "[art.]"]
+   ["μύθους" "ñeʼẽkyreʼỹ"]
+   ["ἐκτραπήσονται." "ohóta"]],
+  5
+  [["σὺ" "nde"]
+   ["δὲ" "hákatu"]
+   ["νῆφε" "eko pyʼapeteĩme"]
+   ["ἐν" "-pe"]
+   ["πᾶσιν," "opavavépe"]
+   ["κακοπάθησον," "ekatavyry mbarete"]
+   ["ἔργον" "apo"]
+   ["ποίησον" "ejapóke"]
+   ["εὐαγγελιστοῦ," "evangelio ñemoaranduhára"]
+   ["τὴν" "[art.]"]
+   ["διακονίαν" "mbaʼapóre"]
+   ["σου" "nde"]
+   ["πληροφόρησον." "emboguata opaitéma"]],
+  6
+  [["ἐγὼ" "che"]
+   ["γὰρ" "guaʼupe"]
+   ["ἤδη" "koʼág̃a"]
+   ["σπένδομαι," "aheja che reko tape hakyrõ'yvóicha"]
+   ["καὶ" "ha"]
+   ["ὁ" "[art.]"]
+   ["καιρὸς" "ára"]
+   ["τῆς" "[art.]"]
+   ["ἀναλύσεώς" "aesẽrã"]
+   ["μου" "che"]
+   ["ἐφέστηκεν." "oĩma tenondepe"]],
+  7
+  [["τὸν" "[art.]"]
+   ["καλὸν" "porãite"]
+   ["ἀγῶνα" "ñorãirõ"]
+   ["ἠγώνισμαι," "añorãirõpaite"]
+   ["τὸν" "[art.]"]
+   ["δρόμον" "jehasa rape"]
+   ["τετέλεκα," "ahasapaite"]
+   ["τὴν" "[art.]"]
+   ["πίστιν" "jeroviakatu"]
+   ["τετήρηκα·" "añongatupaite"]],
+  8
+  [["λοιπὸν" "upégui"]
+   ["ἀπόκειταί" "oñembyaty mante che guarã"]
+   ["μοι" "cheve"]
+   ["ὁ" "[art.]"]
+   ["τῆς" "[art.]"]
+   ["δικαιοσύνης" "tekojoja"]
+   ["στέφανος," "kerayvoty"]
+   ["ὃν" "upeva"]
+   ["ἀποδώσει" "omeʼëta"]
+   ["μοι" "cheve"]
+   ["ὁ" "[art.]"]
+   ["κύριος" "Ñandejára"]
+   ["ἐν" "-pe"]
+   ["ἐκείνῃ" "upe"]
+   ["τῇ" "[art.]"]
+   ["ἡμέρᾳ," "árape"]
+   ["ὁ" "[art.]"]
+   ["δίκαιος" "tekojoja"]
+   ["κριτής," "hekojojahára"]
+   ["οὐ" "nahániri"]
+   ["μόνον" "añoite"]
+   ["δὲ" "hákatu"]
+   ["ἐμοὶ" "cheve"]
+   ["ἀλλὰ" "sino"]
+   ["καὶ" "avei"]
+   ["πᾶσι" "opavavépe"]
+   ["τοῖς" "[art.]"]
+   ["ἠγαπηκόσι" "ohayhuvaʼekuépe"]
+   ["τὴν" "[art.]"]
+   ["ἐπιφάνειαν" "jehechauka ára"]
+   ["αὐτοῦ." "hegua"]],
+  9
+  [["Σπούδασον" "emombaʼapo pyʼypópe"]
+   ["ἐλθεῖν" "eg̃uahẽ"]
+   ["πρός" "ñandive"]
+   ["με" "cheve"]
+   ["ταχέως·" "pyaʼeite"]],
+  10
+  [["Δημᾶς" "Demas"]
+   ["γάρ" "nomerã"]
+   ["με" "che rehe"]
+   ["ἐγκατέλιπεν" "oheja che"]
+   ["ἀγαπήσας" "ohayhu vaʼekue"]
+   ["τὸν" "pe"]
+   ["νῦν" "koʼág̃a"]
+   ["αἰῶνα," "arapy"]
+   ["καὶ" "ha"]
+   ["ἐπορεύθη" "oho"]
+   ["εἰς" "pe"]
+   ["Θεσσαλονίκην," "Tesalonika-pe"]
+   ["Κρήσκης" "Kreske"]
+   ["εἰς" "pe"]
+   ["Γαλλίαν," "Galasia-pe"]
+   ["Τίτος" "Tito"]
+   ["εἰς" "pe"]
+   ["Δαλματίαν·" "Dalmasia-pe"]],
+  11
+  [["Λουκᾶς" "Luka"]
+   ["ἐστιν" "oĩ"]
+   ["μόνος" "ĩte"]
+   ["μετ'" "ndive"]
+   ["ἐμοῦ." "che"]
+   ["Μᾶρκον" "Marko"]
+   ["ἀναλαβὼν" "egueru"]
+   ["ἄγε" "egueraha"]
+   ["μετὰ" "ndive"]
+   ["σεαυτοῦ," "nde rehe"]
+   ["ἔστιν" "oĩ"]
+   ["γάρ" "nomerã"]
+   ["μοι" "che rehe"]
+   ["εὔχρηστος" "iporã mbaʼéichapa ojeporu"]
+   ["εἰς" "pe"]
+   ["διακονίαν." "mbaʼaporã-pe"]],
+  12
+  [["Τυχικὸν" "Tujiko"]
+   ["δὲ" "katu"]
+   ["ἀπέστειλα" "achegetahápe che mondókuri"]
+   ["εἰς" "pe"]
+   ["Ἔφεσον." "Efeso-pe"]],
+  13
+  [["τὸν" "pe"]
+   ["φελόνην," "abrigón"]
+   ["ὃν" "che arekóva"]
+   ["ἀπέλιπον" "che arehejavákuri"]
+   ["ἐν" "pe"]
+   ["Τρῳάδι" "Troas-pe"]
+   ["παρὰ" "Karpo ndive"]
+   ["Κάρπῳ," "Karpo"]
+   ["ἐρχόμενος" "eraha aja"]
+   ["φέρε," "egueru"]
+   ["καὶ" "ha"]
+   ["τὰ" "umi"]
+   ["βιβλία," "kuatiañemuʼã"]
+   ["μάλιστα" "tuichaiterei"]
+   ["τὰς" "umi"]
+   ["μεμβράνας." "pira pirareíva guaʼu"]],
+  14
+  [["Ἀλέξανδρος" "Alehandro"]
+   ["ὁ" "pe"]
+   ["χαλκεὺς" "tumberyvajohára"]
+   ["πολλά" "hetaiterei"]
+   ["μοι" "che rehe"]
+   ["κακὰ" "mbaʼe vai"]
+   ["ἐνεδείξατο·" "omeʼẽkuri chehegui"]
+   ["ἀποδώσει" "omeʼãta chupe"]
+   ["αὐτῷ" "chupe"]
+   ["ὁ" "pe"]
+   ["κύριος" "Ñandejára"]
+   ["κατὰ" "reraitépe"]
+   ["τὰ" "umi"]
+   ["ἔργα" "hembiapo"]
+   ["αὐτοῦ·" "heguireko"]],
+  15
+  [["ὃν" "chupe"]
+   ["καὶ" "avei"]
+   ["σὺ" "nde"]
+   ["φυλάσσου," "eñangareko"]
+   ["λίαν" "tuichaiterei"]
+   ["γὰρ" "nomerã"]
+   ["ἀντέστη" "onohẽkuri hese"]
+   ["τοῖς" "umi"]
+   ["ἡμετέροις" "ore"]
+   ["λόγοις." "ñeʼẽ rehe"]],
+  16
+  [["ἐν" "pe"]
+   ["τῇ" "pe"]
+   ["πρώτῃ" "ñepyrũrãme"]
+   ["μου" "che"]
+   ["ἀπολογίᾳ" "ñemoñeʼẽme"]
+   ["οὐδείς" "avave"]
+   ["μοι" "che rehe"]
+   ["παρεγένετο," "oukuri"]
+   ["ἀλλὰ" "katu"]
+   ["πάντες" "opavave"]
+   ["με" "che"]
+   ["ἐγκατέλιπον·" "oheja cherehe"]
+   ["μὴ" "ani"]
+   ["αὐτοῖς" "chukuéra rehe"]
+   ["λογισθείη·" "ojehovakuaa"]],
+  17
+  [["ὁ" "pe"]
+   ["δὲ" "katu"]
+   ["κύριός" "Ñandejára"]
+   ["μοι" "che rehe"]
+   ["παρέστη" "oĩkuri che yke"]
+   ["καὶ" "ha"]
+   ["ἐνεδυνάμωσέν" "omombaʼeguévakuri"]
+   ["με," "che"]
+   ["ἵνα" "erekóvo"]
+   ["δι'" "rupive"]
+   ["ἐμοῦ" "che"]
+   ["τὸ" "pe"]
+   ["κήρυγμα" "jeroviañeʼẽ"]
+   ["πληροφορηθῇ" "ojehopytyete peve"]
+   ["καὶ" "ha"]
+   ["ἀκούσωσιν" "ohendukuaa"]
+   ["πάντα" "opavave"]
+   ["τὰ" "umi"]
+   ["ἔθνη," "tetãnguéra ypykuéra"]
+   ["καὶ" "ha"]
+   ["ἐρύσθην" "chemoñemongarai"]
+   ["ἐκ" "guihe"]
+   ["στόματος" "juru"]
+   ["λέοντος." "lewõra"]],
+  18
+  [["ῥύσεταί" "chemoñemongaraita"]
+   ["με" "che"]
+   ["ὁ" "pe"]
+   ["κύριος" "Ñandejára"]
+   ["ἀπὸ" "guihe"]
+   ["παντὸς" "opaite"]
+   ["ἔργου" "mbaʼe apópe"]
+   ["πονηροῦ" "mbaʼe vaígui"]
+   ["καὶ" "ha"]
+   ["σώσει" "omongaraita che"]
+   ["εἰς" "pe"]
+   ["τὴν" "tetã réipe"]
+   ["βασιλείαν" "heguireko"]
+   ["αὐτοῦ" "pe"]
+   ["τὴν" "yvágape g̃uarãva"]
+   ["ἐπουράνιον," "yvagagua"]
+   ["ᾧ" "chupe"]
+   ["ἡ" "pe"]
+   ["δόξα" "kuatiaete"]
+   ["εἰς" "upe araroguépema"]
+   ["τοὺς" "umi"]
+   ["αἰῶνας" "saʼyju arakuéra aja"]
+   ["τῶν" "umi"]
+   ["αἰώνων·" "saʼyju arakuéra"]
+   ["ἀμήν." "amén"]],
+  19
+  [["Ἄσπασαι" "emboajo"]
+   ["Πρίσκαν" "Priska"]
+   ["καὶ" "ha"]
+   ["Ἀκύλαν" "Akila"]
+   ["καὶ" "ha"]
+   ["τὸν" "[art.]"]
+   ["Ὀνησιφόρου" "Onesiforo"]
+   ["οἶκον." "óga"]],
+  20
+  [["Ἔραστος" "Erasto"]
+   ["ἔμεινεν" "opyta"]
+   ["ἐν" "pe"]
+   ["Κορίνθῳ," "Korinto-pe"]
+   ["Τρόφιμον" "Trofimo"]
+   ["δὲ" "katu"]
+   ["ἀπέλιπον" "heja"]
+   ["ἐν" "pe"]
+   ["Μιλήτῳ" "Mileto-pe"]
+   ["ἀσθενοῦντα." "hasyva"]],
+  21
+  [["σπούδασον" "eha'ã pytũ'ỹre"]
+   ["πρὸ" "mboyve"]
+   ["χειμῶνος" "ara vaípe"]
+   ["ἐλθεῖν." "eg̃uahẽ"]
+   ["ἀσπάζεταί" "ojoajo"]
+   ["σε" "nde"]
+   ["Εὔβουλος" "Eubulo"]
+   ["καὶ" "ha"]
+   ["Πούδης" "Pude"]
+   ["καὶ" "ha"]
+   ["Λίνος" "Lino"]
+   ["καὶ" "ha"]
+   ["Κλαυδία" "Klaudia"]
+   ["καὶ" "ha"]
+   ["οἱ" "[art.]"]
+   ["ἀδελφοὶ" "joyke'ykuéra"]
+   ["πάντες." "opavavente"]],
+  22
+  [["Ὁ" "[art.]"]
+   ["κύριος" "Ñandejára"]
+   ["μετὰ" "ndive"]
+   ["τοῦ" "[art.]"]
+   ["πνεύματός" "pytu"]
+   ["σου." "nde"]
+   ["ἡ" "[art.]"]
+   ["χάρις" "grasia"]
+   ["μεθ'" "ndive"]
+   ["ὑμῶν." "ñande"]]}}

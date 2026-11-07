@@ -1,0 +1,278 @@
+{:lang :gn,
+ :book :2-corinthians,
+ :chapter 13,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-12T17:53:41.232111117Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "e4e2f9d8e5570790f2f919c59a134537e032972bd9d0feb8a853def17986f0cd"}},
+ :receipts
+ {1 "2026-10-12T17:53:41.232111117Z",
+  2 "2026-10-12T17:53:41.232111117Z",
+  3 "2026-10-12T17:53:41.232111117Z",
+  4 "2026-10-12T17:53:41.232111117Z",
+  5 "2026-10-12T17:53:41.232111117Z",
+  6 "2026-10-12T17:53:41.232111117Z",
+  7 "2026-10-12T17:53:41.232111117Z",
+  8 "2026-10-12T17:53:41.232111117Z",
+  9 "2026-10-12T17:53:41.232111117Z",
+  10 "2026-10-12T17:53:41.232111117Z",
+  11 "2026-10-12T17:53:41.232111117Z",
+  12 "2026-10-12T17:53:41.232111117Z",
+  13 "2026-10-12T17:53:41.232111117Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Τρίτον" "mbohapyhápe"]
+   ["τοῦτο" "ko"]
+   ["ἔρχομαι" "aháta"]
+   ["πρὸς" "peve"]
+   ["ὑμᾶς·" "peẽme"]
+   ["ἐπὶ" "ári"]
+   ["στόματος" "juru"]
+   ["δύο" "mokõi"]
+   ["μαρτύρων" "marangatukuéra rehegua"]
+   ["καὶ" "ha"]
+   ["τριῶν" "mbohapy"]
+   ["σταθήσεται" "ojekuaataʼanga"]
+   ["πᾶν" "opa"]
+   ["ῥῆμα." "ñeʼẽ"]],
+  2
+  [["προείρηκα" "añeʼẽmaʼekuri"]
+   ["καὶ" "ha"]
+   ["προλέγω" "aheʼi mboyve"]
+   ["ὡς" "ahaícha"]
+   ["παρὼν" "ahendypa vove"]
+   ["τὸ" "[art.]"]
+   ["δεύτερον" "mokõihápe"]
+   ["καὶ" "ha"]
+   ["ἀπὼν" "ahendyʼỹ vove"]
+   ["νῦν" "koʼág̃a"]
+   ["τοῖς" "[art.]"]
+   ["προημαρτηκόσιν" "previo ojapo vaʼekue hikuái jejavy"]
+   ["καὶ" "ha"]
+   ["τοῖς" "[art.]"]
+   ["λοιποῖς" "ambuekuérape"]
+   ["πᾶσιν," "opavavépe"]
+   ["ὅτι" "upévare"]
+   ["ἐὰν" "oĩramo"]
+   ["ἔλθω" "aháta"]
+   ["εἰς" "peve"]
+   ["τὸ" "[art.]"]
+   ["πάλιν" "jey"]
+   ["οὐ" "nahániri"]
+   ["φείσομαι," "naiguasúita chupekuéra"]],
+  3
+  [["ἐπεὶ" "gui pene jerovia rupive"]
+   ["δοκιμὴν" "tembeʼu"]
+   ["ζητεῖτε" "perekápe"]
+   ["τοῦ" "[art.]"]
+   ["ἐν" "ryepýpe"]
+   ["ἐμοὶ" "che"]
+   ["λαλοῦντος" "oñeʼẽhína"]
+   ["Χριστοῦ·" "Cristo"]
+   ["ὃς" "haʼéva"]
+   ["εἰς" "peve"]
+   ["ὑμᾶς" "peẽme"]
+   ["οὐκ" "nahániri"]
+   ["ἀσθενεῖ" "ivaivevyʼúva"]
+   ["ἀλλὰ" "hatã"]
+   ["δυνατεῖ" "ipuʼakáva"]
+   ["ἐν" "peẽ ryepýpe"]
+   ["ὑμῖν." "peẽme"]],
+  4
+  [["καὶ" "ha"]
+   ["γὰρ" "upévare"]
+   ["ἐσταυρώθη" "ojehuka vaʼekue kurusúre"]
+   ["ἐξ" "ivaivevyʼúgui"]
+   ["ἀσθενείας," "ivevýigui"]
+   ["ἀλλὰ" "hatã"]
+   ["ζῇ" "ovevéva"]
+   ["ἐκ" "guive"]
+   ["δυνάμεως" "puʼágui"]
+   ["θεοῦ." "Tupã"]
+   ["καὶ" "ha"]
+   ["γὰρ" "upévare"]
+   ["ἡμεῖς" "ñande"]
+   ["ἀσθενοῦμεν" "ñande ivavevyʼýta"]
+   ["ἐν" "ryepýpe"]
+   ["αὐτῷ," "henondépe"]
+   ["ἀλλὰ" "hatã"]
+   ["ζήσομεν" "ñandevekovetaʼanga"]
+   ["σὺν" "ndive"]
+   ["αὐτῷ" "henondépe"]
+   ["ἐκ" "guive"]
+   ["δυνάμεως" "puʼágui"]
+   ["θεοῦ" "Tupã"]
+   ["εἰς" "peve"]
+   ["ὑμᾶς." "peẽme"]],
+  5
+  [["ἑαυτοὺς" "penekoʼẽ"]
+   ["πειράζετε" "eñemonguʼeha peẽ"]
+   ["εἰ" "oĩramo"]
+   ["ἐστὲ" "perekópe"]
+   ["ἐν" "ryepýpe"]
+   ["τῇ" "[art.]"]
+   ["πίστει," "jeroviápe"]
+   ["ἑαυτοὺς" "penekoʼẽ"]
+   ["δοκιμάζετε·" "eñemonguʼeha peẽ"]
+   ["ἢ" "térã"]
+   ["οὐκ" "nahániri"]
+   ["ἐπιγινώσκετε" "pekuaakuaa peẽ"]
+   ["ἑαυτοὺς" "penekoʼẽ"]
+   ["ὅτι" "upévare"]
+   ["Χριστὸς" "Cristo"]
+   ["Ἰησοῦς" "Jesús"]
+   ["ἐν" "ryepýpe"]
+   ["ὑμῖν;" "peẽme"]
+   ["εἰ" "oĩramo"]
+   ["μήτι" "machote"]
+   ["ἀδόκιμοί" "jevyʼaveʼỹva"]
+   ["ἐστε." "peerekóva"]],
+  6
+  [["ἐλπίζω" "añakãrapuʼã"]
+   ["δὲ" "katu"]
+   ["ὅτι" "upéva"]
+   ["γνώσεσθε" "pekuaáta"]
+   ["ὅτι" "upéva"]
+   ["ἡμεῖς" "ñande"]
+   ["οὐκ" "nahániri"]
+   ["ἐσμὲν" "ñanderekóva"]
+   ["ἀδόκιμοι." "jevyʼaveʼỹva"]],
+  7
+  [["εὐχόμεθα" "ñandeñemboʼe Tupã peve"]
+   ["δὲ" "katu"]
+   ["πρὸς" "peve"]
+   ["τὸν" "[art.]"]
+   ["θεὸν" "Tupã"]
+   ["μὴ" "ani"]
+   ["ποιῆσαι" "japóvo"]
+   ["ὑμᾶς" "peẽ"]
+   ["κακὸν" "mbaʼevaivarã"]
+   ["μηδέν," "mbaʼeveve"]
+   ["οὐχ" "nahániri"]
+   ["ἵνα" "tekove"]
+   ["ἡμεῖς" "ñande"]
+   ["δόκιμοι" "iporãva"]
+   ["φανῶμεν," "jahechaukavaʼerã"]
+   ["ἀλλ'" "hatã"]
+   ["ἵνα" "tekove"]
+   ["ὑμεῖς" "peẽ"]
+   ["τὸ" "[art.]"]
+   ["καλὸν" "iporãva"]
+   ["ποιῆτε," "pejapóvo"]
+   ["ἡμεῖς" "ñande"]
+   ["δὲ" "katu"]
+   ["ὡς" "ahaícha"]
+   ["ἀδόκιμοι" "jevyʼaveʼỹva"]
+   ["ὦμεν." "jakóva"]],
+  8
+  [["οὐ" "nahániri"]
+   ["γὰρ" "upévare"]
+   ["δυνάμεθά" "ñandaikatúta"]
+   ["τι" "mbaʼeve"]
+   ["κατὰ" "rehegua"]
+   ["τῆς" "[art.]"]
+   ["ἀληθείας," "tekoiterape"]
+   ["ἀλλὰ" "hatã"]
+   ["ὑπὲρ" "rehegua"]
+   ["τῆς" "[art.]"]
+   ["ἀληθείας." "tekoiterape"]],
+  9
+  [["χαίρομεν" "vyʼaporã roguereko"]
+   ["γὰρ" "upévare"]
+   ["ὅταν" "arakaʼe"]
+   ["ἡμεῖς" "ñande"]
+   ["ἀσθενῶμεν," "roinymbái"]
+   ["ὑμεῖς" "peẽ"]
+   ["δὲ" "hákatu"]
+   ["δυνατοὶ" "ipuʼakáva"]
+   ["ἦτε·" "pẽ"]
+   ["τοῦτο" "koʼãva"]
+   ["καὶ" "ha"]
+   ["εὐχόμεθα," "rojerure"]
+   ["τὴν" "[art.]"]
+   ["ὑμῶν" "peẽ"]
+   ["κατάρτισιν." "emoĩporã"]],
+  10
+  [["διὰ" "rupi"]
+   ["τοῦτο" "koʼãva"]
+   ["ταῦτα" "koʼã mbaʼe"]
+   ["ἀπὼν" "ahátaramo"]
+   ["γράφω," "aikuatia"]
+   ["ἵνα" "tekovepe g̃uarã"]
+   ["παρὼν" "ahína ramo"]
+   ["μὴ" "ani"]
+   ["ἀποτόμως" "tyaiʼỹre"]
+   ["χρήσωμαι" "aiporu"]
+   ["κατὰ" "hekopete"]
+   ["τὴν" "[art.]"]
+   ["ἐξουσίαν" "ñemombaʼe"]
+   ["ἣν" "táva"]
+   ["ὁ" "[art.]"]
+   ["κύριος" "Ñandejára"]
+   ["ἔδωκέν" "omeʼẽ"]
+   ["μοι," "chéve"]
+   ["εἰς" "pe"]
+   ["οἰκοδομὴν" "joguakoha"]
+   ["καὶ" "ha"]
+   ["οὐκ" "nahániri"]
+   ["εἰς" "pe"]
+   ["καθαίρεσιν." "embogue"]],
+  11
+  [["Λοιπόν," "opávo rire"]
+   ["ἀδελφοί," "joykeʼýpe"]
+   ["χαίρετε," "evyʼa"]
+   ["καταρτίζεσθε," "pemoĩporã"]
+   ["παρακαλεῖσθε," "pekakuaapy"]
+   ["τὸ" "[art.]"]
+   ["αὐτὸ" "upe"]
+   ["φρονεῖτε," "pejepyʼaguapy"]
+   ["εἰρηνεύετε," "pyʼaguapýpe peiko"]
+   ["καὶ" "ha"]
+   ["ὁ" "[art.]"]
+   ["θεὸς" "Tupã"]
+   ["τῆς" "[art.]"]
+   ["ἀγάπης" "ayhu"]
+   ["καὶ" "ha"]
+   ["εἰρήνης" "pyʼaguapy"]
+   ["ἔσται" "óta"]
+   ["μεθ'" "ndive"]
+   ["ὑμῶν." "peẽ"]],
+  12
+  [["ἀσπάσασθε" "peñembovyʼa"]
+   ["ἀλλήλους" "paʼũpa"]
+   ["ἐν" "pe"]
+   ["ἁγίῳ" "marangatu"]
+   ["φιλήματι." "jypy"]
+   ["ἀσπάζονται" "oñembovyʼa"]
+   ["ὑμᾶς" "peẽ"]
+   ["οἱ" "[art.]"]
+   ["ἅγιοι" "marangatu kuéra"]
+   ["πάντες." "opa"]],
+  13
+  [["Ἡ" "[art.]"]
+   ["χάρις" "gracia"]
+   ["τοῦ" "[art.]"]
+   ["κυρίου" "Ñandejára"]
+   ["Ἰησοῦ" "Jesús"]
+   ["Χριστοῦ" "Cristo"]
+   ["καὶ" "ha"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη" "ayhu"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "Tupã"]
+   ["καὶ" "ha"]
+   ["ἡ" "[art.]"]
+   ["κοινωνία" "joaju"]
+   ["τοῦ" "[art.]"]
+   ["ἁγίου" "marangatu"]
+   ["πνεύματος" "Espíritu"]
+   ["μετὰ" "ndive"]
+   ["πάντων" "opaite"]
+   ["ὑμῶν." "peẽ"]]}}
